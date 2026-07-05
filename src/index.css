@@ -1,0 +1,64 @@
+/* src/index.css */
+
+:root {
+  /* --- VARIÁVEIS MODO CLARO (Industrial Clean) --- */
+  --bg-app: #E5E5E5;          /* Cinza mais escuro para contraste */
+  --bg-panel: #FFFFFF;        /* Branco puro para painéis */
+  --bg-input: #F9F9F9;        /* Fundo suave para inputs */
+  --text-main: #333333;       /* Texto quase preto */
+  --text-muted: #666666;      /* Texto secundário */
+  --border-color: #CCCCCC;    /* Bordas mais visíveis */
+  --primary: #FFA500;         /* Laranja (Destaque) */
+  --primary-hover: #e69500;   /* Laranja mais escuro */
+  --header-bg: #2D2D2D;       /* Header quase preto */
+  --shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra padrão */
+  
+  /* Cores SVG */
+  --sheet-fill: #FFFFFF;
+  --sheet-stroke: #333333;
+}
+
+/* --- VARIÁVEIS MODO ESCURO (Industrial Dark) --- */
+.dark-mode {
+  --bg-app: #121212;          /* Preto quase absoluto */
+  --bg-panel: #1E1E1E;        /* Cinza escuro para painéis */
+  --bg-input: #2C2C2C;        /* Cinza mais claro para inputs */
+  --text-main: #E0E0E0;       /* Branco gelo */
+  --text-muted: #AAAAAA;      /* Cinza claro */
+  --border-color: #444444;    /* Bordas sutis */
+  --primary: #FFA500;         /* Laranja mantém o destaque */
+  --primary-hover: #FFB733;   /* Laranja mais claro */
+  --header-bg: #000000;       /* Header preto */
+  --shadow: 0 4px 6px rgba(0,0,0,0.5); /* Sombra mais forte */
+
+  /* Cores SVG */
+  --sheet-fill: #2C2C2C; 
+  --sheet-stroke: #888888;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Reset global de Inputs e Botões para ficarem bonitos */
+input, select, button {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Scrollbar personalizada (opcional, mas fica bonito) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-app);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 5px;
+}

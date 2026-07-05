@@ -1,0 +1,137 @@
+/* src/components/InputForms/PieceInput.css */
+
+/* Reutiliza estilos base de formulário */
+.form-section {
+  background-color: var(--bg-panel);
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.form-section h3 {
+  color: var(--text-main);
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  border-left: 5px solid var(--primary);
+  padding-left: 10px;
+}
+
+/* --- GRID LAYOUT --- */
+.piece-header, 
+.piece-item {
+  display: grid;
+  /* Colunas ajustadas para o conteúdo das peças */
+  /* Nome | Largura | Altura | Qtd | Chapa | Botão */
+  grid-template-columns: 2fr 1fr 1fr 0.8fr 2fr 100px; 
+  gap: 12px;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.piece-header {
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.piece-item {
+  margin-bottom: 10px;
+}
+
+/* Wrappers para mobile */
+.input-wrapper {
+  width: 100%;
+}
+
+.mobile-label {
+  display: none; /* Escondido no Desktop */
+}
+
+/* Garante que inputs ocupem a célula do grid */
+.col-name, .col-width, .col-height, .col-quantity, .col-sheet, .col-action {
+  width: 100%;
+}
+
+.col-action {
+  text-align: right;
+}
+
+/* Estilo dos Inputs */
+input[type="text"],
+input[type="number"],
+select {
+  background-color: var(--bg-input);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  padding: 10px;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(255, 165, 0, 0.2);
+}
+
+.add-piece-container {
+  margin-top: 20px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 15px;
+}
+
+/* Botões */
+.add-btn {
+  background-color: var(--primary);
+  color: #222;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+}
+
+/* RESPONSIVIDADE: TABLET E CELULAR */
+/* Usamos 900px porque essa tabela tem muitas colunas */
+@media (max-width: 900px) {
+  
+  .piece-header {
+    display: none; /* Esconde cabeçalho */
+  }
+
+  .piece-item {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    background-color: var(--bg-app); /* Destaca o cartão */
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+
+  .mobile-label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+  }
+}

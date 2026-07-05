@@ -1,0 +1,32 @@
+/* src/App.css */
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--bg-app);
+  transition: background-color 0.3s;
+}
+
+.content {
+  flex-grow: 1;
+  width: 95%; /* Um pouco mais largo em telas pequenas */
+  max-width: 1200px;
+  margin: 30px auto; /* Mais espaço no topo e base */
+  
+  /* Estilo de "Cartão" */
+  background-color: var(--bg-panel);
+  padding: 30px;
+  border-radius: 12px; /* Cantos mais arredondados */
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color); /* Borda sutil para definição */
+}
+
+/* Título Principal */
+.content h2 {
+  color: var(--text-main);
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+  margin-top: 0;
+}

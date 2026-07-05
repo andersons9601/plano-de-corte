@@ -1,0 +1,170 @@
+/* src/components/InputForms/SheetInput.css */
+
+.form-section {
+  background-color: var(--bg-panel);
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.form-section h3 {
+  color: var(--text-main);
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  border-left: 5px solid var(--primary);
+  padding-left: 10px;
+}
+
+/* --- GRID LAYOUT --- */
+.sheet-header, 
+.sheet-item {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 100px; 
+  gap: 15px;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.sheet-header {
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sheet-item {
+  margin-bottom: 10px;
+}
+
+/* Wrappers para agrupar Label + Input (necessário para o mobile) */
+.input-wrapper {
+  width: 100%;
+}
+
+/* O Rótulo Móvel começa escondido (Desktop) */
+.mobile-label {
+  display: none; 
+}
+
+.col-name, .col-width, .col-height, .col-action {
+  width: 100%;
+}
+
+.col-action {
+  text-align: right;
+}
+
+input[type="text"],
+input[type="number"] {
+  background-color: var(--bg-input);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  padding: 10px;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(255, 165, 0, 0.2);
+}
+
+.add-btn {
+  background-color: var(--primary);
+  color: #222;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.remove-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+}
+
+.sheet-controls {
+  margin-top: 20px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end; 
+}
+
+.settings-group {
+  display: flex;
+  gap: 20px;
+}
+
+.kerf-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.kerf-group label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+/* RESPONSIVIDADE: CELULAR */
+@media (max-width: 768px) {
+  
+  /* Esconde o cabeçalho completamente */
+  .sheet-header {
+    display: none; 
+  }
+
+  /* Transforma a linha em um cartão empilhado */
+  .sheet-item {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-app); /* Destaca o cartão */
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    gap: 15px; /* Espaço entre os campos */
+  }
+
+  /* Mostra os rótulos acima de cada campo */
+  .mobile-label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+  }
+
+  .sheet-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+  
+  .settings-group {
+    flex-direction: column;
+  }
+
+  /* Deixa o placeholder mais claro e em itálico */
+input::placeholder {
+  color: #aaa;
+  font-style: italic;
+  font-weight: normal;
+  opacity: 0.7;
+}
+}

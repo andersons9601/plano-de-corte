@@ -1,0 +1,28 @@
+/* src/components/CuttingPlan/CuttingPlanViewer.css */
+
+.plan-wrapper {
+  border: 1px solid var(--border-color);
+  /* ... */
+}
+
+.plan-wrapper h3 {
+  background-color: var(--bg-app); /* Fundo do título */
+  color: var(--text-main);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.svg-container {
+  background-color: var(--bg-panel);
+}
+
+/* AQUI ESTÁ O SEGREDO DO MODO ESCURO NO DESENHO */
+.sheet-background {
+  fill: var(--sheet-fill);     /* Branco no claro, Cinza no escuro */
+  stroke: var(--sheet-stroke); /* Borda que muda de cor */
+  stroke-width: 2px;
+}
+
+/* Texto dentro do SVG precisa ser visível */
+.sheet-text {
+  fill: var(--text-muted) !important; /* Força a cor da variável */
+}

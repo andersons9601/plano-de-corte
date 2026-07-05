@@ -1,0 +1,44 @@
+/* src/components/Summary/SummaryTable.css */
+
+.summary-container {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: var(--bg-input); /* Fundo sutilmente diferente */
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.summary-container h2 {
+  color: var(--text-main);
+  border-bottom: 2px solid var(--primary);
+}
+
+.summary-table h3 {
+  color: var(--text-muted);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-panel);
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-main);
+}
+
+th {
+  background-color: var(--bg-app); /* Cabeçalho levemente mais escuro */
+  font-weight: 600;
+}
+
+/* Efeito zebrado nas linhas opcional, mas ajuda na leitura */
+tr:nth-child(even) {
+  background-color: rgba(0,0,0,0.02); /* Muito sutil */
+}
+.dark-mode tr:nth-child(even) {
+  background-color: rgba(255,255,255,0.02);
+}
